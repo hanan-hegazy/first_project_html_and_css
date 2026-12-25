@@ -1,0 +1,1081 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 7500px;
+}
+
+
+
+
+.home {
+    background-image: url("../images/pngtree-some-pink-flowers-at-the-side-of-a-white-perfume-bottle-image_12984345.jpg");
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+}
+
+.home,
+
+.products,
+.sec5,
+.secc7,
+.secc10,
+.sec2,
+.sec10,
+.secc9 {
+    height: 100vh;
+}
+
+.home2div1,
+.home2div2,
+.home2div3,
+.imgsec3,
+.sec3immg,
+.sec5words,
+.sec5img,
+.imgfloat,
+.parafl,
+.immgsec8,
+.immgsec82,
+.fffloat,
+.div1,
+.div2,
+.div3,
+.div11,
+.div22,
+.div33,
+.divvsec6,
+.pparent,
+.partright,
+.partleft {
+    float: left;
+}
+
+.home-overlay {
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+.home-content {
+    position: absolute;
+    top: 35%;
+    left: 20%;
+    transform: translate(-150, -300);
+    text-align: center;
+    line-height: 100px;
+}
+
+.header {
+    opacity: 0.8;
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(252, 143, 19, 0.5);
+    overflow: auto;
+    padding-right: 25px;
+    margin-right: 25px;
+    z-index: 10;
+}
+
+.search-header {
+    position: relative;
+    width: 240px;
+    height: 30px;
+    background-color: rgb(250, 250, 252);
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 25px;
+    border: 0;
+}
+
+.partleft {
+    margin-left: 250px;
+    margin-top: 15px;
+}
+
+.icon-header {
+    color: white;
+    font-size: 22px;
+    margin-left: 25px;
+    margin-right: -8px;
+}
+
+.leaftyhe {
+    margin-left: 10px;
+}
+
+.searchicon {
+    position: absolute;
+    top: 17px;
+    left: 80px;
+    font-size: 15px;
+}
+
+ul li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+ul a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+
+}
+
+.hoverty::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(162, 90, 8);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.hoverty:hover::after {
+    width: 100%;
+    height: 10%;
+    opacity: 0.7;
+}
+
+.h-home {
+    font-size: 80px;
+    color: #d78930;
+}
+
+.p-home {
+    line-height: 20px;
+    color: rgb(255, 245, 245);
+    font-size: 20px;
+}
+
+.btn1,
+.btn2 {
+    width: 120px;
+    height: 50px;
+    border-radius: 15px;
+    cursor: pointer;
+    border-style: hidden;
+
+}
+.btn1{
+    /* margin-left: 90px; */
+}
+.btn2 {
+    background-color: #d4a875;
+    color: #fffdfd;
+    margin-right: 90px;
+    margin-left: 10px;
+}
+
+.btn1:hover {
+    opacity: 0.6;
+}
+
+.btn2:hover {
+    opacity: 0.6;
+}
+
+
+.sec3div1,
+.sec3div2,
+.iteams,
+.parent1,
+.parent2,
+.sec5,
+.parennnt,
+.sec8,
+.imgsec8,
+.sec10,
+.secc9 {
+    overflow: auto;
+}
+
+.line1 {
+    margin: auto;
+    margin-top: 10px;
+    width: 90px;
+}
+
+.line1,
+.line2 {
+    height: 4px;
+    background-color: #e6891f;
+}
+
+.sec2h2,
+.sec3h3,
+.sec4h4,
+.sec6h6,
+.sec10h10 {
+    margin-top: 120px;
+    text-align: center;
+
+}
+
+.sec2h2,
+.sec3h3,
+.sec4h4,
+.sec5h5 {
+    font-size: 40px;
+}
+
+.home2div1,
+.home2div2,
+.home2div3 {
+    width: 280px;
+    height: 200px;
+    border: 1px solid rgb(209, 117, 59);
+    text-align: center;
+    border-radius: 8px;
+    line-height: 40px;
+    position: relative;
+}
+
+
+.home2div1 {
+    margin-left: 130px;
+}
+
+.home2div2 {
+    margin-left: 75px;
+    margin-right: 75px;
+}
+
+.sec2 p {
+    color: gray;
+    line-height: 20px;
+}
+
+.aff:hover p {
+    color: rgba(0, 0, 0, 1);
+}
+
+.sec2 a {
+    text-decoration: none;
+    color: rgb(159, 94, 25);
+    font-size: larger;
+}
+
+.hh:hover {
+    color: rgb(113, 64, 18);
+}
+
+.aff:hover .hh {
+    color: gray;
+}
+
+.aff::after {
+    content: " ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transition: 0.5s;
+    background-color: #e6a55b;
+    border-radius: 8px;
+}
+
+.aff:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+}
+
+
+.i1,
+.i2,
+.i3 {
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.isec5,
+.i1,
+.i2,
+.i3 {
+    color: #febe75;
+}
+
+.aff:hover .ii {
+    color: #824500;
+}
+
+.sec3 {
+    background-color: #ffefdc;
+    height: 110vh;
+}
+
+.sec3h3 {
+    padding: 40px 0 1px 0;
+}
+
+.sec3div1,
+.sec3div2 {
+    width: 80%;
+    margin-left: 100px;
+    height: 430px;
+}
+
+.sec3div1 {
+    margin-top: 40px;
+}
+
+.sec3div2 {
+    margin-top: -140px;
+}
+
+.home2div1,
+.home2div2,
+.home2div3 {
+    margin-top: 70px;
+}
+
+.imgsec3,
+.sec3immg {
+    position: relative;
+    width: 24.5%;
+    text-align: center;
+    height: 60%;
+    margin-left: 70px;
+}
+
+.sec3imgh2 {
+    margin-top: 60px;
+}
+
+.overlayy,
+.overlayy1 {
+    top: 0;
+    left: 0;
+    width: 121.7%;
+    height: 97%;
+    position: absolute;
+    line-height: 50px;
+    visibility: hidden;
+    opacity: 0;
+    color: #fc8600;
+    background: rgba(0, 0, 0, 0.4);
+
+}
+
+.imgsec3:hover .overlayy {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sec3immg:hover .overlayy1 {
+    opacity: 1;
+    visibility: visible;
+}
+
+.i {
+
+    width: 40px;
+    height: 27px;
+    background-color: white;
+    border-radius: 5px;
+    padding: 5px 0 0 0;
+    font-size: 20px;
+}
+
+.sec3 p {
+    color: white;
+}
+
+.parent1 {
+    margin-top: 50px;
+}
+
+.div1,
+.div11 {
+
+    /* margin-left: 230px; */
+}
+
+.div2,
+.div22 {
+    /* margin-left: 50px; */
+    /* margin-right: 50px; */
+}
+
+.div1,
+.div2,
+.div3,
+.div11,
+.div22,
+.div33 {
+    width: 300px;
+    height: 180px;
+    border: 1px solid rgb(236, 166, 79);
+    text-align: center;
+    border-radius: 11px;
+    /* position: relative; */
+}
+
+.parent1 h1 {
+    font-size: 25px;
+    display: inline;
+
+}
+
+.parent2 h1 {
+    font-size: 25px;
+    display: inline;
+}
+
+.hhover:hover .ll {
+    color: #f6a952;
+}
+
+.div11,
+.div22,
+.div33 {
+    margin-top: 20px;
+}
+
+.i111,
+.i222,
+.i333,
+.i444,
+.i555,
+.i666 {
+    font-size: 28px;
+    margin-right: 240px;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: #e8993e;
+}
+
+.hhover:hover .im {
+    color: #824500;
+}
+
+.jj::after {
+    content: " ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transition: 0.5s;
+    background-color: #e6a55b;
+    border-radius: 11px;
+
+}
+
+.jj:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+
+}
+
+.mm::after {
+    content: " ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transition: 0.5s;
+    background-color: #e6a55b;
+}
+
+.mm:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.products p {
+    color: #ababab;
+}
+
+.hhover:hover p {
+    color: rgba(0, 0, 0, 1);
+}
+
+.sec33img,
+.sec33img1 {
+    width: 300px;
+    height: 250px;
+}
+
+.sec5 {
+    width: 80%;
+    margin-left: 140px;
+    line-height: 40px;
+}
+
+.presec5 {
+    line-height: 20px;
+    color: #838383;
+    word-spacing: -3px;
+
+}
+
+.ssec5immg {
+    width: 390px;
+    height: 450px;
+    margin-left: 210px;
+}
+
+.sec5h5,
+.presec5 {
+    margin-top: 60px;
+}
+
+.line2 {
+    margin-top: 11px;
+    width: 70px;
+}
+
+.sec55 p {
+    color: #3e3e3e;
+}
+
+.circle-container {
+    display: flex;
+    margin-left: 370px;
+}
+
+.leftyyy {
+    margin-left: 16px;
+}
+
+.circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+.leftyyy:hover {
+    background-color: #cf7915;
+}
+
+.circle.active {
+    background-color: #cf7915;
+}
+
+.isec5 {
+    margin-right: 4px;
+}
+
+/*////////////////////////////////////////////////////////////////////////////*/
+.secc6 {
+    background-image: url("../images/pexels-mareefe-932587.jpg");
+}
+
+.sec8,
+.secc6 {
+    width: 100%;
+    height: 80%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 700px;
+    background-attachment: fixed;
+}
+
+.sec6-overlay,
+.sec8-overlay {
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.sec6-content {
+    position: absolute;
+    top: 42%;
+    left: 20%;
+    text-align: center;
+    height: 80%;
+}
+
+.iteams {
+    margin-left: -23px;
+}
+
+.iconsec6 {
+    font-size: 45px;
+    color: #dd9259;
+}
+
+.center1,
+.center2 {
+    margin-right: 160px;
+
+}
+
+.center1 {
+    margin-left: 170px;
+}
+
+
+.h33 {
+    margin-top: 27px;
+}
+
+.h33,
+.spannn {
+    font-size: 23px;
+    color: rgb(188, 191, 194);
+
+}
+
+/*/////////////////////////////////////////////////////////////////*/
+.parennnt {
+    margin-top: 50px;
+    width: 80%;
+    margin-left: 240px;
+}
+
+.diivv2 {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.h4sec7 {
+    margin-top: 30px;
+}
+
+.divvsec6 {
+    width: 300px;
+    height: 370px;
+    border: 1px solid rgb(243, 143, 86);
+    text-align: center;
+    border-radius: 13px;
+    line-height: 40px;
+    font-weight: 900;
+    position: relative;
+
+}
+
+.cir1 {
+    border: 2px solid rgb(232, 184, 116);
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    margin: auto;
+    text-align: center;
+    line-height: 25px;
+}
+
+.bub1 {
+    width: 152px;
+    height: 29px;
+    border-color: #e6891f;
+    border-radius: 8px;
+}
+
+.ppcir {
+    margin-top: 20px;
+    font-size: 38px;
+}
+
+.pree1 {
+    margin-top: 18px;
+    line-height: 30px;
+    font-size: 15px;
+}
+
+.divvsec6:hover .h4sec7 {
+    color: #fb8907;
+}
+
+.divvsec6:hover .cir1 {
+    border-color: #7c5517;
+}
+
+.divvsec6::after {
+    content: " ";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    transition: 0.6s;
+    background-color: #e6a55b;
+    border-radius: 13px;
+    z-index: -1;
+}
+
+.divvsec6:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+}
+
+/*////////////////////////////////////////////////////////////////////////////*/
+.sec8 {
+    background-image: url("../images/pexels-valeriya-965992.jpg");
+}
+
+.spacee,
+.spppac {
+    margin-left: 100px;
+}
+
+.sec8-content {
+    margin-top: 100px;
+    margin-left: 270px;
+}
+
+.imgsec8 {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.sec8,
+.secc6 {
+    height: 50vh;
+}
+
+.parafl {
+    margin-top: 24px;
+    margin-left: 20px;
+    line-height: 35px;
+}
+
+.parafl h3 {
+    color: #dad4d4;
+    font-size: xx-large;
+}
+
+.parafl h4 {
+    font-size: 22px;
+    color: #d2852e;
+}
+
+.sec8-content .pinsec8 {
+    margin-top: 115px;
+    font-weight: 900;
+    color: #ebe8e8;
+}
+
+/*///////////////////////////////////////////////*/
+.bigparent {
+    margin-top: 100px;
+    margin-left: 240px;
+}
+
+.pparent {
+    background-color: #cfcfcf;
+    text-align: center;
+    line-height: 36px;
+    width: 25%;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+.divvimg {
+    width: 85%;
+    height: 100%;
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+}
+
+.leftyy {
+    margin-left: 3%;
+}
+
+.pparent img {
+    width: 100%;
+}
+
+.pparent:hover .phovver {
+    color: #cf7915;
+}
+
+.pparent:hover .hhhoveer {
+    color: #fafafa;
+}
+
+.pparent::after {
+    content: " ";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    transition: 0.6s;
+    background-color: #e6a55b;
+    border-radius: 10px;
+}
+
+.pparent:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.team-iconss a i {
+    line-height: 40px;
+}
+
+.team-iconss a {
+    width: 40px;
+    height: 40px;
+    display: block;
+    color: #fff;
+    background-color: rgb(217, 155, 68);
+    margin-left: auto;
+}
+
+.ffont {
+    font-weight: 400;
+}
+
+.team-iconss {
+    position: absolute;
+    width: 100%;
+    height: 94%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    visibility: hidden;
+}
+
+.pparent:hover .team-iconss {
+    visibility: visible;
+}
+
+/*//////////////////////////////////////////////////////////////////////////*/
+.sec10h10 {
+    font-size: 45px;
+}
+
+.imgsec10 {
+    border: 1px solid rgb(240, 160, 69);
+    width: 350px;
+    height: 500px;
+    margin-top: 34px;
+    border-radius: 10px;
+    float: left;
+    text-align: center;
+    position: relative;
+}
+
+.spaacy {
+    margin-left: 54px;
+    margin-right: 54px;
+}
+
+.leftt {
+    margin-left: 200px;
+}
+
+.boord {
+    border-radius: 13px;
+}
+
+.h4sec10 {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.sec10p {
+    font-size: 17px;
+    margin-top: 20px;
+    color: #595959;
+}
+
+.linksec10,
+.boord {
+    margin-top: 23px;
+}
+
+.alink {
+    text-decoration: none;
+    color: #573601;
+}
+
+.medium {
+    margin-top: 8px;
+}
+
+.icco {
+    margin-top: 26px;
+    color: #754800;
+}
+
+.iconleft {
+    margin-left: 22px;
+}
+
+
+.imgsec10::before {
+    content: " ";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    transition: 0.6s;
+    background-color: #e6a55b;
+    border-radius: 10px;
+    z-index: -1;
+}
+
+.imgsec10:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+}
+
+.imgsec10:hover .sppan {
+    color: #745634;
+}
+
+.imgsec10:hover .h4sec10 {
+    color: #a4a2a2;
+}
+
+.imgsec10:hover .sec10p {
+    color: #824500;
+}
+
+/*///////////////////////////////////////////////////////*/
+.secc11 {
+    height: 42vh;
+    background-color: #f4ddb6;
+    text-align: center;
+}
+
+.iconsec11 {
+    color: #f1eded;
+}
+
+.psec11 {
+    font-size: small;
+    margin-top: 10px;
+}
+
+
+.iconssec11 {
+    color: white;
+    width: 60px;
+    height: 60px;
+    font-size: 32px;
+    float: left;
+    border-radius: 50%;
+    margin-top: 20px;
+    background-color: #e7a356;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.iconn {
+    overflow: auto;
+    margin-left: 544px;
+}
+
+.iconssec11:hover {
+    background-color: #824500;
+}
+
+.iimg {
+    margin-top: 23px;
+    border-radius: 10px;
+}
+
+.lefft {
+    margin-left: 7px;
+}
+
+/*/////////////////////////////////////////////////////////////////////////////////*/
+/* ========== Layout fixes: fits any screen size ========== */
+html { scroll-behavior: smooth; }
+body { height: auto; overflow-x: hidden; }
+.products, .sec5, .secc7, .sec2, .sec10, .secc9, .sec3, .secc11 { height: auto; padding-bottom: 60px; }
+.home { height: 100vh; min-height: 500px; }
+#about, #portfolio, #services, #prices, #team, #blog, #contact { scroll-margin-top: 60px; }
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; height: auto; min-height: 50px; margin: 0; padding: 6px 20px; overflow: visible; }
+.partright { position: relative; }
+.partleft { margin: 0; }
+.search-header, .icon-header { margin-top: 0; }
+.icon-header { margin: 0; }
+.searchicon { top: 8px; left: auto; right: 12px; }
+.home-content { top: 50%; left: 50%; width: 90%; transform: translate(-50%, -50%); line-height: 1.6; }
+.h-home { font-size: clamp(36px, 6vw, 80px); }
+.p-home { line-height: 1.6; margin: 15px 0 25px; }
+.btn2 { margin-right: 0; }
+.home2, .parent2, .sec3div1, .sec3div2, .parennnt, .bigparent, #blog, .iteams, .sec8-content, .iconn { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+.sec2h2, .sec3h3, .sec4h4, .sec6h6, .sec10h10 { margin-top: 0; padding-top: 70px; }
+.sec3h3 { padding-bottom: 0; }
+#blog > h2, #blog > .line1 { flex-basis: 100%; }
+#blog > .line1 { flex-basis: 90px; margin: -20px 45% 0; }
+.home2div1, .home2div2, .home2div3 { margin: 40px 0 0; height: auto; min-height: 200px; }
+.div1, .div2, .div3, .div11, .div22, .div33 { position: relative; height: auto; min-height: 200px; margin: 0; padding: 0 12px 15px; }
+.products .home2 { margin-top: 50px; }
+.parent2 { margin-top: 30px; }
+.ll { display: block !important; font-size: 20px !important; }
+.sec3div1, .sec3div2 { width: 90%; height: auto; margin: 30px auto 0; }
+.imgsec3, .sec3immg { width: 300px; height: 250px; margin: 0; }
+.overlayy, .overlayy1 { width: 100%; height: 100%; }
+.sec5 { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; width: 90%; margin: auto; }
+.sec5words { max-width: 520px; }
+.presec5 { white-space: pre-wrap; font-family: inherit; }
+.ssec5immg { width: 100%; max-width: 390px; height: auto; margin: 60px 0 0; }
+.sec5img { max-width: 390px; }
+.circle-container { margin: 10px 0 0; justify-content: center; }
+.sec8, .secc6 { height: auto; min-height: 420px; }
+.sec6-overlay, .sec8-overlay { position: static; min-height: 420px; display: flex; align-items: center; justify-content: center; padding: 50px 20px; }
+.sec6-content { position: static; height: auto; width: 100%; }
+.iteams { margin: 0; gap: 80px; }
+.center1, .center2 { margin: 0; }
+.sec8-content { margin: 0; gap: 60px; }
+.immgsec8, .immgsec82 { max-width: 480px; }
+.spacee, .spppac { margin-left: 0; }
+.sec8-content .pinsec8 { clear: both; margin-top: 0; padding-top: 25px; }
+.parennnt { width: 90%; margin: 50px auto 0; }
+.diivv2 { margin: 0; }
+.divvsec6 { height: auto; padding-bottom: 25px; z-index: 0; }
+.pree1 { white-space: pre-line; font-family: inherit; }
+.bigparent { margin: 60px 0 0; }
+.pparent { width: 300px; margin: 0; padding-bottom: 10px; }
+.divvimg { height: auto; }
+.divvimg img { display: block; height: 220px; object-fit: cover; }
+.team-iconss { height: 100%; }
+.leftt, .spaacy { margin-left: 0; margin-right: 0; }
+.imgsec10 { width: min(350px, 92%); height: auto; padding-bottom: 25px; z-index: 0; }
+.sec10p { padding: 0 15px; }
+.iconn { margin: 0; gap: 8px; }
+.iconssec11, .lefft { margin-left: 0; }
+@media (max-width: 800px) {
+    .header { position: sticky; top: 0; justify-content: center; gap: 8px; }
+    .partleft { text-align: center; }
+    ul a { font-size: 15px; }
+    .sec8, .secc6 { background-attachment: scroll; }
+}
+.presec5 { word-spacing: normal; font-size: 16px; line-height: 1.6; } .sec5img { width: 100%; }
